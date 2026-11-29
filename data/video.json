@@ -13567,6 +13567,37 @@
           "#"
         ]
       }
+    },
+    {
+      "judul": "Wu Dong Qian Kun Season 7",
+      "updatedAt": "2026-11-29T13:03",
+      "rating": "7.2",
+      "kategori": "donghua populer",
+      "genre": [
+        "Action",
+        "Martial Arts",
+        "Fantasy",
+        "Martial Arts",
+        "Romance"
+      ],
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrmampPyWkV5N9Es0JtnB0o2DL1ugkliKzDdH6Oqx-u3ly7lXn0T8iGA8GT43ZkcFvmFuyS95fQ5YXyttT8cGCloROiCWLKD7nw56KfEb6-caxWa_92ru95pordBv6TslmUXg7IOb05hFsMLk5MLRMwD4gzj5edXO6g-fZlm0hms6gflwtq2kNLHtVc6_T/s1280/Wu-Dong-Qian-Kun-Season-7.jpg",
+      "jadwal": "minggu",
+      "status": "segera",
+      "studio": "Motion Magic / Shanghai Motion Magic",
+      "season": "2026",
+      "durasi": "20 Min/Eps",
+      "totalEp": "24",
+      "mulaiDari": 1,
+      "eps": {
+        "1": "DT_Nn2GnyCaGz2Fujmvmxt1VB",
+        "2": "DT_S9kQBW2fyD7gjgNKTfJTVb",
+        "3": "DT_Vw5Z3aXc3ExGBY7Cv1cWn6"
+      },
+      "download": {
+        "sl": [
+          "#"
+        ]
+      }
     }
   ],
   "images": [
