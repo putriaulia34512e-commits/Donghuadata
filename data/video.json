@@ -1377,7 +1377,7 @@
     },
     {
       "judul": "Oriental Martial Academy",
-      "updatedAt": "2026-11-26T11:29",
+      "updatedAt": "2026-12-03T19:42",
       "kategori": "donghua populer",
       "genre": [
         "Action",
@@ -1422,7 +1422,17 @@
         ],
         "18": "DT_AM9W7jGKgKRb9vQRz2VJuA",
         "19": "RV_rkbb1uft4ukf",
-        "20": "DT_DoH9yjvuHoQCAREmRfDN9W"
+        "20": "DT_DoH9yjvuHoQCAREmRfDN9W",
+        "21": [
+          {
+            "nama": "SERVER 1",
+            "id": "RM_v7h4kke"
+          },
+          {
+            "nama": "SERVER 2",
+            "id": "DM_k3DHhKbSAofRu5NjScy"
+          }
+        ]
       },
       "download": {
         "sl": [
