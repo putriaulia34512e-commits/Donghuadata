@@ -141,7 +141,6 @@
         ]
       }
     },
-    
     {
       "judul": "BTTH Movie: Battle of Two Emperors",
       "unlockEpisode": 0,
@@ -2039,7 +2038,7 @@
     },
     {
       "judul": "Renegade imortall",
-      "updatedAt": "2026-11-30T10:26",
+      "updatedAt": "2026-12-06T20:09",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -2117,7 +2116,17 @@
             "id": "DT_QK6i2dWT28eapFD9UmwcF2"
           }
         ],
-        "169": "DT_Wuq1bnwfkoi2HdHnPLYEkn"
+        "169": "DT_Wuq1bnwfkoi2HdHnPLYEkn",
+        "170": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_SFEHmjJfArARGEoQKERJUg"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_3U6QNpk1GYmfuMWiDi5DM5"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -4741,7 +4750,7 @@
     },
     {
       "judul": "TALES OF HARDING GODS",
-      "updatedAt": "2026-11-29T12:48",
+      "updatedAt": "2026-12-06T20:09",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -4815,7 +4824,17 @@
             "id": "DT_648wypz1W9Dw3ThpXp9LZS"
           }
         ],
-        "111": "DT_2PbJMLCiEAdAjGECkpDJH9"
+        "111": "DT_2PbJMLCiEAdAjGECkpDJH9",
+        "112": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_7ZqyFq3jGCb1aWhz2HTaUX"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_JcoYaBT4XFcmaVJabcSxtf"
+          }
+        ]
       },
       "download": {
         "sl": [
