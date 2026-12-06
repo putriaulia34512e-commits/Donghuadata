@@ -108,6 +108,41 @@
       }
     },
     {
+      "judul": "Dao of the Bizarre Immortal",
+      "updatedAt": "2026-12-06T19:34",
+      "rating": "7.2",
+      "kategori": "donghua populer",
+      "genre": [
+        "Action",
+        "Fantasy",
+        "adventure",
+        "historical",
+        "horor"
+      ],
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzzAX3DBUKws-BjZeeq-EtlwTVu-IOoqmPhgnDDq2iHS1oU2v261P0JjQbDeA2U3GHiuaZ0QF8r_SciYB2gwIdRBU-WoxexIPIH6bKGjBrRRiT1Iux0Xojm3BDQhwi5dx7Lqcyo5frU-tsfJgzVkYObUYTffSaQxd6d-HVIhzZa2KLXFcEO7s3KmFLkw/s2560/Dao-of-the-Bizarre-Immortal-scaled.webp",
+      "jadwal": "sabtu",
+      "status": "ongoing",
+      "sinopsis": "Sebuah Dao Surgawi yang aneh para dewa dan Buddha yang luar biasa—apakah itu nyata? Atau palsu? Li Huowang, yang tersesat dalam kebingungan, tidak dapat membedakan kebenaran",
+      "studio": "D ROCK-ART",
+      "season": "2026",
+      "durasi": "20 Min/Eps",
+      "totalEp": "16",
+      "mulaiDari": 1,
+      "eps": {
+        "1": "DT_9NJbs8cbUTHA4U9t8w3Qgp",
+        "2": "DT_KEQPoo6uhbbzwRcbHi5Lxj",
+        "3": "DT_FYPGHGZdt6868tzrrvPjLy"
+      },
+      "download": {
+        "sl": [
+          "https://sfl.gl/ciq6LF",
+          "https://sfl.gl/5xuA",
+          "https://sfl.gl/pvTK"
+        ]
+      }
+    },
+    
+    {
       "judul": "BTTH Movie: Battle of Two Emperors",
       "unlockEpisode": 0,
       "updatedAt": "2026-11-22T13:37",
