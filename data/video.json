@@ -4800,7 +4800,7 @@
     },
     {
       "judul": "TALES OF HARDING GODS",
-      "updatedAt": "2026-12-06T20:09",
+      "updatedAt": "2026-12-13T15:08",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -4884,7 +4884,8 @@
             "nama": "SUB ENG",
             "id": "DT_JcoYaBT4XFcmaVJabcSxtf"
           }
-        ]
+        ],
+        "113": "DT_WyruhRtDU7TE8CSAA2GKFF"
       },
       "download": {
         "sl": [
@@ -4916,7 +4917,7 @@
     },
     {
       "judul": "martial master",
-      "updatedAt": "2026-12-08T13:01",
+      "updatedAt": "2026-12-13T15:08",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5050,7 +5051,17 @@
         "713": "DT_QiVNkrHJL8h7uZKexMLWX",
         "714": "DT_YZXv1co5ayY8qkP25Wg8rj",
         "715": "DT_HQZxALiaxPzNyHX7AUMSp8",
-        "716": "DT_EewGxtZLB8LLAGfAwkoKE9"
+        "716": "DT_EewGxtZLB8LLAGfAwkoKE9",
+        "717": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_6RN4N6JNwhvDsbcooRUZcM"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_SLfAoQNoD2kjM5AVDLhb1Y"
+          }
+        ]
       },
       "download": {
         "sl": [
