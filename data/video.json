@@ -3273,7 +3273,7 @@
     },
     {
       "judul": "The Supreme Dantian",
-      "updatedAt": "2026-12-06T10:20",
+      "updatedAt": "2026-12-14T07:43",
       "kategori": "donghua populer",
       "genre": [
         "Action",
@@ -3339,7 +3339,13 @@
         "38": "RV_uby08snw1wfq",
         "39": "RV_0zp614rvsml1",
         "40": "RV_8kfsdmqqeu1e",
-        "41": "UB_njgf7s8auqod"
+        "41": "UB_njgf7s8auqod",
+        "42": [
+          {
+            "nama": "MULTI SUB",
+            "id": "DM_kCZWrB4uqCWRTxNEUvc"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -4370,7 +4376,7 @@
     },
     {
       "judul": "Urban Ancient Immortal Doctor",
-      "updatedAt": "2026-12-14T07:34",
+      "updatedAt": "2026-12-14T07:42",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -4476,7 +4482,19 @@
         ],
         "233": "DM_ku4NmjRL6ObJM2NcVG6",
         "234": "DM_k4GaeYqEMnGGdKNhF9Y",
-        "235": "DM_k4kfYQuLzL8IzvNFUky"
+        "235": "DM_k4kfYQuLzL8IzvNFUky",
+        "236": [
+          {
+            "nama": "MULTI SUB",
+            "id": "DM_kxhbZQs9I4SqQrNwS0e"
+          }
+        ],
+        "237": [
+          {
+            "nama": "MULTI SUB",
+            "id": "DM_k6SgJz7qLc1k1LNFmFY"
+          }
+        ]
       },
       "download": {
         "sl": [
