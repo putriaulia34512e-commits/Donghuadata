@@ -792,7 +792,7 @@
     },
     {
       "judul": "one Slash the sky ",
-      "updatedAt": "2026-12-07T12:57",
+      "updatedAt": "2026-12-14T13:23",
       "rating": "7.8",
       "kategori": "donghua populer",
       "genre": [
@@ -834,7 +834,8 @@
         "18": "DM_k5NV87fdecEF9mMLtBs",
         "19": "DT_L6DGM4GMU54WU4WbRbj65a",
         "20": "DT_BwADjweYnrn3N1EyDFXBgs",
-        "21": "DT_5ejPrhozkFNpfmmkodVrQe"
+        "21": "DT_5ejPrhozkFNpfmmkodVrQe",
+        "22": "DT_HDsDVyJYF99JriWFDUsYhe"
       },
       "download": {
         "sl": [
@@ -5415,7 +5416,7 @@
     },
     {
       "judul": "supreme GODS EMPEROR",
-      "updatedAt": "2026-12-11T10:01",
+      "updatedAt": "2026-12-14T13:24",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5536,7 +5537,17 @@
         "662": "DT_C4XcEWbaS8oeq97oNGqJy1",
         "663": "DT_EYTNekqGbCGP642yuJMw9j",
         "664": "DT_M4qzCpCFueZcuAZtweFbnE",
-        "665": "DT_4tyUfmCvTsE68BxovUjM9m"
+        "665": "DT_4tyUfmCvTsE68BxovUjM9m",
+        "666": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_TbrU1GB4P4Zmw2Zn3hk37d"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_EUgrMH92b6bA1Cytnqkv7L"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -5979,7 +5990,7 @@
     },
     {
       "judul": "Lingwu continent",
-      "updatedAt": "2026-12-11T10:01",
+      "updatedAt": "2026-12-14T13:30",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -6062,7 +6073,8 @@
         "237": "DM_k6iqG0R5TEWC54Nel9Y",
         "238": "DM_k2v6hd2IjiqL3QNlYto",
         "239": "RV_ebogdykiwci8",
-        "240": "DM_k3YMkqRd4sni9VNBjSe"
+        "240": "DM_k3YMkqRd4sni9VNBjSe",
+        "241": "DM_k6hLKZfSkR9d5ZNGYYG"
       },
       "download": {
         "sl": [
@@ -14176,7 +14188,7 @@
     },
     {
       "judul": "Surviving The Apocalypse",
-      "updatedAt": "2026-12-07T13:05",
+      "updatedAt": "2026-12-14T13:28",
       "rating": "7.2",
       "kategori": "donghua populer",
       "genre": [
@@ -14200,7 +14212,9 @@
         "5": "DT_AL4QeWkq3YKtAJWrBwFvp6",
         "6": "DT_RajtVwnPXBCMpdwUyGLGE2",
         "7": "DT_vohJBrkjywvXPKLk372HT",
-        "8": "DT_2qEkesD7xLP1LN3imxZYTT"
+        "8": "DT_2qEkesD7xLP1LN3imxZYTT",
+        "9": "DT_JojE8pvqK3iMe9XGksompX",
+        "10": "DT_K7zmLgD1hrpHVWZBPqSR4U"
       },
       "download": {
         "sl": [
