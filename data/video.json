@@ -2428,7 +2428,7 @@
     },
     {
       "judul": "Lord of the Ancient gods Grave",
-      "updatedAt": "2026-12-12T12:20",
+      "updatedAt": "2026-12-15T22:50",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -2555,6 +2555,16 @@
           {
             "nama": "SUB ENG",
             "id": "DT_LUZJFNjrSz8i4cQUcnh4hn"
+          }
+        ],
+        "509": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_KinTMtaC7yqQW8nRParFSk"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_TanWc3KCcTtdyvcSqfj2xo"
           }
         ]
       },
@@ -3008,7 +3018,7 @@
     },
     {
       "judul": "Shrouding the heavens",
-      "updatedAt": "2026-12-09T13:43",
+      "updatedAt": "2026-12-15T22:50",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -3078,7 +3088,17 @@
         ],
         "191": "DT_3VLLhxkYHsFcYPJcYsFFBi",
         "192": "DT_8SWfHgsz4Q3MV3wNQivMBE",
-        "193": "DT_D6D8BaY2brXRa4F8mCZJC7"
+        "193": "DT_D6D8BaY2brXRa4F8mCZJC7",
+        "194": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_NxcHpMbY1Bz7vSE7eb3wmc"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_PgzSeX5QZkPaLsg18nhU5w"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -7886,7 +7906,7 @@
         "fantasy",
         "isekai",
         "Reincarnation",
-         "Seinen"
+        "Seinen"
       ],
       "rating": "6.5",
       "status": "ongoing",
@@ -7899,16 +7919,16 @@
       "mulaiDari": 1,
       "eps": {
         "1": "BG_AD6v5dwqoEm6yQ3gP9tp8LZ8vC1tEjIIM2M490iDOB0UUwk20t2ZH_BqKEp9bNATA81ozwo0rrzNb4XngyVumDVIdvmRUiMGK6a-jM7_LuCHU60r4lb7Ck9xyDvr1MTJH820rl7SCNM",
-"2": "BG_AD6v5dztoS2pLHZJOOQ4WwqeY85hNfHuK0a7d45-H_hhAyAmfeRHrSDVRZpg5MBmLCee18AaPCvqYkD0ezMUCZwuw7MpzBR-RDYlQKCZDZivTu6ff7uICONQIm5V2w9kGLvSw4KWFJM",
-"3": "BG_AD6v5dxSXZaCBn17_b9d9bNUInbwfjMz3saOLgee3thhURSy9GLd-KoLdq_p7EU11Oxo_mkBZQuWpDaMRKOa35woCo01Hu1_MTJbzQgtBX5CGyIfQB8gXfo6cL0pLah7NIPvBOfp6hM",
-"4": "BG_AD6v5dzg7nYUiN0kqSCGHZXTn0YtoAGXIrgM5Zk11M0mVy19f8vNVqJjSoMXMrHCYLG-EnRBSTz6x42ROCUi0Ici0EidfRuqTPer0CAiUVAIlUmdQqYv7QChGP4hMjG-EfJ1GaDvaHcS",
-"5": "BG_AD6v5dxR0iga7BpIf6UzZyntE-NtmBqCV1FiNCIykWv6cYpsKh5TodNOtYUTybUSE-8p7c0PLHHSGMnO0WDpMi5azdTjdyILetuc1xhXFlRyI-hQKTbNanMfa6oyAT2WAxHdjoZ1FqsL",
-"6": "BG_AD6v5dwQu50slxKbnPKz2K5RnF2X2WbbQfCYVOYt2oMew8Dl7CTEmwmlc935Qwt6AwChQ-GuHBeOFBjbPRZcySrYsq3a6LtqJSCZtwxMYjO46i_u4zFeIGDKeghYXmhohLz-3edJsiCs",
-"7": "BG_AD6v5dxoIhNginUQr0jthkZ8blpP3iAPLrY68QX1zmBjN3pDHbAOJb5p4fQUkTuePt2bAwgFB5oa51rzxatP0LCJ3pCVENE6EZSOchOsAA6L4RbgvQdBpBvoHs8b_WQQbFR8NEZJfoU",
-"8": "BG_AD6v5dwUzeYyxZxZ21s6BboQpLNofbPThGY3Mr8fLkE2YsCFBchvH1nXDUMkyfhvMbYsekqYZDPEOzY_6BfeeomnqCmhVlPWo7T8VgZusRgc1g1zwnB2Y8PyoHEOreqMIpo819iHLwtU",
-"9": "BG_AD6v5dxssDamTFjtZ09xnkqhlhyzbv-RUWg2iZ9ZEmn-GLqRUHB-Z48yBWcyzyQ7RNoYcwp9kZkMbN9EjUDWrYh1RXxj_qLg6j36eUEFWAGOBgFidKvKkf-Cgcc2WdDKH2ifTY_Gw4g",
-"10": "BG_AD6v5dyWOG9CU4CntPAQdfR2okoVFgryly3NImFhcsHpAL1LnBAx3AmSAsPDOQ-y2caeNYEIn_Q59RsyedwpdsS548XnRrUJUJtCJb7I9C_A82rzc_kDUNsqVDkQS3q1zHcXkZXPfWI",
-"11": "BG_AD6v5dyur21MVEzWsINc5ZZ3PAhLuNwfTg_EPwb-vpVx9jZ7yhjR79ySWMb93HNAlvJKCmRJNWZU3ibYHdsFVfy4u9pkhvxTcAQU_ZVSMJgKhzb3SsSO132ASz1QBV79PJtxPfDCI78"
+        "2": "BG_AD6v5dztoS2pLHZJOOQ4WwqeY85hNfHuK0a7d45-H_hhAyAmfeRHrSDVRZpg5MBmLCee18AaPCvqYkD0ezMUCZwuw7MpzBR-RDYlQKCZDZivTu6ff7uICONQIm5V2w9kGLvSw4KWFJM",
+        "3": "BG_AD6v5dxSXZaCBn17_b9d9bNUInbwfjMz3saOLgee3thhURSy9GLd-KoLdq_p7EU11Oxo_mkBZQuWpDaMRKOa35woCo01Hu1_MTJbzQgtBX5CGyIfQB8gXfo6cL0pLah7NIPvBOfp6hM",
+        "4": "BG_AD6v5dzg7nYUiN0kqSCGHZXTn0YtoAGXIrgM5Zk11M0mVy19f8vNVqJjSoMXMrHCYLG-EnRBSTz6x42ROCUi0Ici0EidfRuqTPer0CAiUVAIlUmdQqYv7QChGP4hMjG-EfJ1GaDvaHcS",
+        "5": "BG_AD6v5dxR0iga7BpIf6UzZyntE-NtmBqCV1FiNCIykWv6cYpsKh5TodNOtYUTybUSE-8p7c0PLHHSGMnO0WDpMi5azdTjdyILetuc1xhXFlRyI-hQKTbNanMfa6oyAT2WAxHdjoZ1FqsL",
+        "6": "BG_AD6v5dwQu50slxKbnPKz2K5RnF2X2WbbQfCYVOYt2oMew8Dl7CTEmwmlc935Qwt6AwChQ-GuHBeOFBjbPRZcySrYsq3a6LtqJSCZtwxMYjO46i_u4zFeIGDKeghYXmhohLz-3edJsiCs",
+        "7": "BG_AD6v5dxoIhNginUQr0jthkZ8blpP3iAPLrY68QX1zmBjN3pDHbAOJb5p4fQUkTuePt2bAwgFB5oa51rzxatP0LCJ3pCVENE6EZSOchOsAA6L4RbgvQdBpBvoHs8b_WQQbFR8NEZJfoU",
+        "8": "BG_AD6v5dwUzeYyxZxZ21s6BboQpLNofbPThGY3Mr8fLkE2YsCFBchvH1nXDUMkyfhvMbYsekqYZDPEOzY_6BfeeomnqCmhVlPWo7T8VgZusRgc1g1zwnB2Y8PyoHEOreqMIpo819iHLwtU",
+        "9": "BG_AD6v5dxssDamTFjtZ09xnkqhlhyzbv-RUWg2iZ9ZEmn-GLqRUHB-Z48yBWcyzyQ7RNoYcwp9kZkMbN9EjUDWrYh1RXxj_qLg6j36eUEFWAGOBgFidKvKkf-Cgcc2WdDKH2ifTY_Gw4g",
+        "10": "BG_AD6v5dyWOG9CU4CntPAQdfR2okoVFgryly3NImFhcsHpAL1LnBAx3AmSAsPDOQ-y2caeNYEIn_Q59RsyedwpdsS548XnRrUJUJtCJb7I9C_A82rzc_kDUNsqVDkQS3q1zHcXkZXPfWI",
+        "11": "BG_AD6v5dyur21MVEzWsINc5ZZ3PAhLuNwfTg_EPwb-vpVx9jZ7yhjR79ySWMb93HNAlvJKCmRJNWZU3ibYHdsFVfy4u9pkhvxTcAQU_ZVSMJgKhzb3SsSO132ASz1QBV79PJtxPfDCI78"
       },
       "download": {
         "sl": [
@@ -7934,9 +7954,9 @@
         "fantasy",
         "isekai",
         "Reincarnation",
-         "Seinen",
-         "Romance",
-         "Shounen"
+        "Seinen",
+        "Romance",
+        "Shounen"
       ],
       "rating": "6.31",
       "status": "ongoing",
@@ -7949,16 +7969,16 @@
       "mulaiDari": 1,
       "eps": {
         "1": "BG_AD6v5dxM2wKeoFLQ_WIBdi9k6wWBggqDqTSE49YKVqm_aIaOZeGvxg3-Ka6KT_pKV6RpjM9hwBnIUhI97u7GEKpM17chrVywjEWRXQDUyLgt_sQUPguoV2H1pLfR23VD4BF1OcuE-ESg",
-"2": "BG_AD6v5dw-uWQx3Bu5X2nzyIIrgNqbX9u54WCLIk5e9bYCV_PQamZIHUXZVObi_qaJY1ASPY8YbkSHuXnwu1EZ-sK5UHgWj00RHK9IXhD_7kw8AIPaYe_voKJB-9SLoP0ypSZkOI4VCsdf",
-"3": "BG_AD6v5dzGz-Wr35yT6W-RT8YF-9cfhMmRqKbod8ubTBhk4U51s33n7xq_M70osdxKuBYtr8SzbrZ_OIefogaz_kYTe1fQHbAdeMn5g71PE0GKeBYNoItPEcoqWvEOP0L08AT4FlsgkOs",
-"4": "BG_AD6v5dzp98LrLaqLwJMPRjJlyIg-lfVArJlPGDJkoHc7pLF_HLvNbCiv1NuaRWSnrZxgyjzw_bGsXNwiaUbeBfrT-B4LR5rgtjx2iVbildvJ1aVhWN95Hago4h2JS_T0DiXpz9x8MreH",
-"5": "BG_AD6v5dyEnkCy0QFTNCDvWMzKWu1dGp4C4KC9e9zInvGGOwkzD6hKaFHd6gzaKlDp3jBcBRy-Y9frNjM1Xd5uhv4iLU_gGw5n-7nMt0rMAPYqGaHqDT3Vj-GssKkZdQ67l0EdHyoCOu8Z",
-"6": "BG_AD6v5dxUaDtj1c38J71S8Dz6lveb2BTtlyWTzxXt3gDW92dnoclAQdDMh-Yh-OUCgrF0w3S7F8h72umZeEwA3d7c6mewuv8lDvt1g-d5rZ19X23SF4yq__z-_WLFNrb0g1e144HPBKOT",
-"7": "BG_AD6v5dzeV8Ub00B9odWWhByJCwqUafGgOMAyJPRQm1wjRPFU5QybNHCTCLyIhTSuygiblme6WhsNT2tSzFwkYN21dkDQmIhtq1ieg86Vq9VsMbk-aFngBnyYOCQj5r98a2Qr0-atl8xq",
-"8": "BG_AD6v5dzYAFFtbrDjytjkXP7RNx3BLqywU0BFOOZnBfxYAx6N6ngyTAlQ1iMTbLgN5xiCq0yDzdQLyRIpxcvLJCZ22PAAVumHAbF_1SiIOic3HnjUnDEb9EnsLy4wdNAWSc2J_xdbRSB5",
-"9": "BG_AD6v5dzD4MhpEvVrTAV6PBuwVjCbbOY4SBp8XQLVxGKZiuoHZgLtEpZ95f0SJcsw2acmp0QAeTyGBVPmNfc7pY7ECBXrdXhkaHIJHHrxmAVcNEGDWdThwm47KIEviKSRCaX4InVtUV95",
-"10": "BG_AD6v5dw7z6z9Rviqw7Ot--UMVvKLykhQTXtoWBKoRPViEJdmKBKnl4nnllhs5a3m7eYRb5Ixvv6NzWPup_nyIsZln6zkObuzJD_Tz7a6zS4e-QwbZqwWnYHDU0p8HACP1qDGYpJG0Yc",
-"11": "BG_AD6v5dwle4xd6oGEWlb-R7wb4Z0pw31TUWzz4iSpTLTjXuTSxp_0Q5PcZIz6zmOY8h-7VjcDwKWPDupxsfRz-2cuMtuGW-fo-fVAo7RkJC5zJanH5sw_4_bwVh596f3oLrgx0tcXiTBe"
+        "2": "BG_AD6v5dw-uWQx3Bu5X2nzyIIrgNqbX9u54WCLIk5e9bYCV_PQamZIHUXZVObi_qaJY1ASPY8YbkSHuXnwu1EZ-sK5UHgWj00RHK9IXhD_7kw8AIPaYe_voKJB-9SLoP0ypSZkOI4VCsdf",
+        "3": "BG_AD6v5dzGz-Wr35yT6W-RT8YF-9cfhMmRqKbod8ubTBhk4U51s33n7xq_M70osdxKuBYtr8SzbrZ_OIefogaz_kYTe1fQHbAdeMn5g71PE0GKeBYNoItPEcoqWvEOP0L08AT4FlsgkOs",
+        "4": "BG_AD6v5dzp98LrLaqLwJMPRjJlyIg-lfVArJlPGDJkoHc7pLF_HLvNbCiv1NuaRWSnrZxgyjzw_bGsXNwiaUbeBfrT-B4LR5rgtjx2iVbildvJ1aVhWN95Hago4h2JS_T0DiXpz9x8MreH",
+        "5": "BG_AD6v5dyEnkCy0QFTNCDvWMzKWu1dGp4C4KC9e9zInvGGOwkzD6hKaFHd6gzaKlDp3jBcBRy-Y9frNjM1Xd5uhv4iLU_gGw5n-7nMt0rMAPYqGaHqDT3Vj-GssKkZdQ67l0EdHyoCOu8Z",
+        "6": "BG_AD6v5dxUaDtj1c38J71S8Dz6lveb2BTtlyWTzxXt3gDW92dnoclAQdDMh-Yh-OUCgrF0w3S7F8h72umZeEwA3d7c6mewuv8lDvt1g-d5rZ19X23SF4yq__z-_WLFNrb0g1e144HPBKOT",
+        "7": "BG_AD6v5dzeV8Ub00B9odWWhByJCwqUafGgOMAyJPRQm1wjRPFU5QybNHCTCLyIhTSuygiblme6WhsNT2tSzFwkYN21dkDQmIhtq1ieg86Vq9VsMbk-aFngBnyYOCQj5r98a2Qr0-atl8xq",
+        "8": "BG_AD6v5dzYAFFtbrDjytjkXP7RNx3BLqywU0BFOOZnBfxYAx6N6ngyTAlQ1iMTbLgN5xiCq0yDzdQLyRIpxcvLJCZ22PAAVumHAbF_1SiIOic3HnjUnDEb9EnsLy4wdNAWSc2J_xdbRSB5",
+        "9": "BG_AD6v5dzD4MhpEvVrTAV6PBuwVjCbbOY4SBp8XQLVxGKZiuoHZgLtEpZ95f0SJcsw2acmp0QAeTyGBVPmNfc7pY7ECBXrdXhkaHIJHHrxmAVcNEGDWdThwm47KIEviKSRCaX4InVtUV95",
+        "10": "BG_AD6v5dw7z6z9Rviqw7Ot--UMVvKLykhQTXtoWBKoRPViEJdmKBKnl4nnllhs5a3m7eYRb5Ixvv6NzWPup_nyIsZln6zkObuzJD_Tz7a6zS4e-QwbZqwWnYHDU0p8HACP1qDGYpJG0Yc",
+        "11": "BG_AD6v5dwle4xd6oGEWlb-R7wb4Z0pw31TUWzz4iSpTLTjXuTSxp_0Q5PcZIz6zmOY8h-7VjcDwKWPDupxsfRz-2cuMtuGW-fo-fVAo7RkJC5zJanH5sw_4_bwVh596f3oLrgx0tcXiTBe"
       },
       "download": {
         "sl": [
@@ -7972,7 +7992,6 @@
         ]
       }
     },
-    
     {
       "judul": "Otome Kaijuu Caram liser",
       "updatedAt": "2026-09-18T17:23",
@@ -13685,7 +13704,7 @@
     },
     {
       "judul": "Choujun! Choujou-senpai",
-      "updatedAt": "2026-12-09T14:16",
+      "updatedAt": "2026-12-15T22:50",
       "kategori": "anime",
       "genre": [
         "comedy",
@@ -13729,7 +13748,8 @@
             "id": "UB_1ans698ysfeg"
           }
         ],
-        "10": "BG_AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw"
+        "10": "BG_AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw",
+        "11": "BG_AD6v5dx3aDD9HJQheBMhzAEeDl1b4kggLuNz9dIAW719k6NOQ68z1YYoBQPF4FEFyKeF57BUjBcI4TvfoKn_oC-s-Eud_TJliIVpvjvM8BvbuYSj3ehStgIFZh5JKwfN-yfLWc1aHXqH"
       },
       "download": {
         "sl": [
