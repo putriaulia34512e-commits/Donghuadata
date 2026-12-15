@@ -3274,7 +3274,7 @@
     },
     {
       "judul": "The Supreme Dantian",
-      "updatedAt": "2026-12-14T07:43",
+      "updatedAt": "2026-12-15T10:27",
       "kategori": "donghua populer",
       "genre": [
         "Action",
@@ -3346,7 +3346,8 @@
             "nama": "MULTI SUB",
             "id": "DM_kCZWrB4uqCWRTxNEUvc"
           }
-        ]
+        ],
+        "43": "DM_k2UNoDf7GqWDigNI6pg"
       },
       "download": {
         "sl": [
@@ -4656,7 +4657,7 @@
     },
     {
       "judul": "againt the sky supreme",
-      "updatedAt": "2026-12-12T06:05",
+      "updatedAt": "2026-12-15T10:28",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -4770,7 +4771,8 @@
         "571": "DT_TopAuNwfPBjKmM2Q7A4EBj",
         "572": "DT_GwtXNtkcmGrbb6cWaGQsWM",
         "573": "DT_TKpakEt14vmPXNknmz4CUd",
-        "574": "DT_6c8vc48Wgb4m96fvVj9rbw"
+        "574": "DT_6c8vc48Wgb4m96fvVj9rbw",
+        "575": "DM_koW2fMwWwcoyb2NJ6ge"
       },
       "download": {
         "sl": [
@@ -4949,7 +4951,7 @@
     },
     {
       "judul": "martial master",
-      "updatedAt": "2026-12-13T15:08",
+      "updatedAt": "2026-12-15T10:23",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5092,6 +5094,16 @@
           {
             "nama": "SUB ENG",
             "id": "DT_SLfAoQNoD2kjM5AVDLhb1Y"
+          }
+        ],
+        "718": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_P9ZCVN2sWAQthsw6vpQm1d"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_Gr4yGnBtsGf3cTEkdGcWea"
           }
         ]
       },
@@ -5602,7 +5614,7 @@
     },
     {
       "judul": "100.000 Years of Refening qi",
-      "updatedAt": "2026-12-12T12:10",
+      "updatedAt": "2026-12-15T10:24",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5740,7 +5752,17 @@
         "399": "DT_5VJwhXWvkm2dEr3kXCgjMD",
         "400": "DT_Qz9LdpmMwZxgfX4tJhb9Up",
         "401": "DM_k4Hw9CdY0vVT7KNuBGy",
-        "402": "DT_jeDNss7ABFd1UfxtijDF2"
+        "402": "DT_jeDNss7ABFd1UfxtijDF2",
+        "403": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_JGr11Peye3XRMf8MmCYbVz"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_DTgs3y2SCMygyeMZaGvS5z"
+          }
+        ]
       },
       "download": {
         "sl": [
