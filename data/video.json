@@ -935,7 +935,7 @@
     },
     {
       "judul": " God of Eternity",
-      "updatedAt": "2026-12-08T13:22",
+      "updatedAt": "2026-12-15T13:21",
       "rating": "5.6",
       "kategori": "donghua populer",
       "genre": [
@@ -1012,7 +1012,9 @@
         "40": "RV_ihyijlmevkuj",
         "41": "RV_c6re37nj366a",
         "42": "RV_np7oes5hfo8r",
-        "43": "RV_oxqbe5esd2mg"
+        "43": "RV_oxqbe5esd2mg",
+        "44": "RV_glsexcixmmr1",
+        "45": "RV_nhv9jd0oquqd"
       },
       "download": {
         "sl": [
@@ -14026,7 +14028,7 @@
       "judul": " Mahou Shoujo Ikusei Keikaku: Restart",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-09T14:19",
+      "updatedAt": "2026-12-15T13:19",
       "kategori": "anime",
       "genre": [
         "action",
@@ -14092,7 +14094,8 @@
             "id": "UB_7ac133u55u6j"
           }
         ],
-        "10": "BG_AD6v5dwGd7f7oDyzR3GqaAgJu4_VyVvwbDqPgSTnfWbPNJanOh6Vkguck7s5bxB45O-8XmoPZ51OUPfjlbh-fOtFaMTilcdCdLYR7Y0Sjex6_gmT3wWP-ESZmqdH8_WrWW1IhKVcGX7_"
+        "10": "BG_AD6v5dwGd7f7oDyzR3GqaAgJu4_VyVvwbDqPgSTnfWbPNJanOh6Vkguck7s5bxB45O-8XmoPZ51OUPfjlbh-fOtFaMTilcdCdLYR7Y0Sjex6_gmT3wWP-ESZmqdH8_WrWW1IhKVcGX7_",
+        "11": "BG_AD6v5dzoVmbSv6Do3UdmJHITESZI_oFhaOBLnijhYFho_Q1KyVTlXqDjAUFyhI0iw1JoVptgFf7RYfMWVafSVd2ghakrBDiJstpdmLi37HvpKMhP3fDGVjfBWjvyFMN4UMHr92Y-5Soe"
       },
       "download": {
         "sl": [
