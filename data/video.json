@@ -115,7 +115,7 @@
         "action",
         "adventure",
         "historical",
-         "martial art"
+        "martial art"
       ],
       "status": "ongoing",
       "jadwal": "kamis",
@@ -127,9 +127,33 @@
       "mulaiDari": 1,
       "sinopsis": "Setelah perjalanan panjang selama tiga tahun sejauh enam ribu mil, Xu Fengnian, playboy paling bejat di dunia, kembali ke Liang Utara. Saat berhadapan dengan ayahnya, Xu Xiao, ia menyadari bahwa pedang Liang Utara pada akhirnya akan menjadi miliknya. Kali ini, pelayannya, Huang Tua, mempersembahkan nyawanya sebagai tanda kesetiaan, sambil dengan hormat mengajak sang pangeran memasuki dunia bela diri. Xu Fengnian tak lagi menyembunyikan kekuatannya, melainkan dengan berani menghunus pedangnya, menghadapi ancaman ganda dari istana kekaisaran dan dunia bela diri, mewujudkan rencana besarnya, serta secara bertahap mengungkap kebenaran di balik kematian ibunya, Wu Su.",
       "eps": {
-        "1": "UB_15maik4eej7q",
-        "2": "UB_r0b3mapttzcu",
-        "3": "UB_pnb38v8xm52k"
+        "1": [
+          {
+            "id": "UB_15maik4eej7q"
+          },
+          {
+            "nama": "SUB INDO SERVER 2",
+            "id": "MM_of4e1iojk6x"
+          }
+        ],
+        "2": [
+          {
+            "id": "UB_r0b3mapttzcu"
+          },
+          {
+            "nama": "SUB INDO SERVER 2",
+            "id": "MM_zk2paozaabj"
+          }
+        ],
+        "3": [
+          {
+            "id": "UB_pnb38v8xm52k"
+          },
+          {
+            "nama": "SUB INDO SERVER 2",
+            "id": "MM_zwqzkkok5xp"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -147,7 +171,7 @@
         "action",
         "adventure",
         "fantasy",
-         "Sci-Fi"
+        "Sci-Fi"
       ],
       "status": "ongoing",
       "jadwal": "kamis",
@@ -159,8 +183,32 @@
       "mulaiDari": 1,
       "sinopsis": "Musim ke 2 The First Order Season 2 ",
       "eps": {
-        "1": "DM_k7liw3uYBlepeBNN3tI",
-        "2": "DM_k1wCCvewaUMWKFNN5Mi"
+        "1": [
+          {
+            "id": "DM_k7liw3uYBlepeBNN3tI"
+          },
+          {
+            "nama": "SUB INDO SERVER 2",
+            "id": "MM_m5zty8mf7lz"
+          },
+          {
+            "nama": "SUB INDO SERVER 3",
+            "id": "UB_ysz04aorxnu0"
+          }
+        ],
+        "2": [
+          {
+            "id": "DM_k1wCCvewaUMWKFNN5Mi"
+          },
+          {
+            "nama": "SUB INDO SERVER 2",
+            "id": "MM_we15hb45isf"
+          },
+          {
+            "nama": "SUB INDO SERVER 3",
+            "id": "UB_9enzrclpn3e6"
+          }
+        ]
       },
       "download": {
         "sl": [
