@@ -1083,7 +1083,7 @@
       "judul": " The Guardian of Daxia",
       "unlockEpisode": 1,
       "coinPrice": 120,
-      "updatedAt": "2026-12-16T15:10",
+      "updatedAt": "2026-12-17T13:05",
       "kategori": "donghua populer",
       "genre": [
         "action",
@@ -1141,6 +1141,16 @@
           {
             "nama": "SUB ENG",
             "id": "DT_LEwHy5wVVuYXHGaT1Mjusy"
+          }
+        ],
+        "26": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_77GV5wjVyKBrrhw9MCz1tR"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_VUHV8YJfySWNC6vMkxTGVS"
           }
         ]
       },
@@ -1446,7 +1456,7 @@
     },
     {
       "judul": "Oriental Martial Academy",
-      "updatedAt": "2026-12-10T17:17",
+      "updatedAt": "2026-12-17T13:05",
       "kategori": "donghua populer",
       "genre": [
         "Action",
@@ -1502,7 +1512,17 @@
             "id": "DM_k3DHhKbSAofRu5NjScy"
           }
         ],
-        "22": "DT_V5jhLss1Yjm68DmKPebAvz"
+        "22": "DT_V5jhLss1Yjm68DmKPebAvz",
+        "23": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_Q7SH43WoHqmFLiW5zPK3wi"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_YCd93rS6mnvm7hAzVi3vXY"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -3873,7 +3893,7 @@
     },
     {
       "judul": "Against The Gods",
-      "updatedAt": "2026-12-10T17:17",
+      "updatedAt": "2026-12-17T13:06",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -3929,7 +3949,8 @@
         ],
         "65": "DT_SPdKb6GD4srxazCYVZNheB",
         "66": "DT_7agNUJqmWMHDHeZrDbZsuq",
-        "67": "DT_QHUHYk52ifvyDkPLoXfRaP"
+        "67": "DT_QHUHYk52ifvyDkPLoXfRaP",
+        "68": "DT_PYaiSn914BzdRpmnodLsvC"
       },
       "download": {
         "sl": [
