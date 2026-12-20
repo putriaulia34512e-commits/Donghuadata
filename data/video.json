@@ -10202,7 +10202,7 @@
     },
     {
       "judul": " Magical★Explorer",
-      "updatedAt": "2026-12-12T09:11",
+      "updatedAt": "2026-12-20T08:31",
       "kategori": "anime",
       "genre": [
         "ecchi",
@@ -10245,6 +10245,16 @@
           },
           {
             "id": "BG_AD6v5dxYeA9sl-uXpd2DJupCt0Sz0DYjOP1aUUcbzu-MTF3YFWJa8qKH908usxJyldzCoiUoetrgBY_nwaiZL41wpI8sCgHy8TXGpjgdnGDrrKKgkRlztSTbQk7yLfBUW0kK9SkPBUdW"
+          }
+        ],
+        "13": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_yvxq7ppqitfs"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_b84t1x7zhs3u"
           }
         ]
       },
@@ -12669,7 +12679,7 @@
       "judul": " Zombie Sagashitemasu",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-12T09:11",
+      "updatedAt": "2026-12-20T08:31",
       "kategori": "anime",
       "genre": [
         "adventure",
@@ -12700,7 +12710,17 @@
         "7": "BG_AD6v5dx0jZghTBm9IypxXqDl2j03FIJ_iLDID4iiXdv2jb7UUYmAri8Etj45bUSCwU7J1Giaxn1OKJGDzuNkVA3Zkl7ez9O3vzPrqJH_6inDNaF1C10Tulnn8hrEAK1_7TTZjN6n-a",
         "8": "BG_AD6v5dzSFq9fF1ob7PLyKTrEG-6sqwnzkgrf0Li3VSCqI12hfXN4ZhghVPhXB8Yaj-bLOIi5v3x3jmO2sDW4wgl-cWm7ACol0TWpQLpwQgz-hpUTyBKtbt3Cfn7Ewfl-kdGr-ydFrWNu",
         "9": "BG_AD6v5dyfwtgflWdeQA_dKgWciVYCnqZF6MJTwGeRTpVWMz_cpdWJtQWasLTiplf5gdnRACD3r5v2ZlGxXmV8Z2Jk9FQBOCV9Qrb_B8V8V5bTBFXsUTCIYmbEo4jesmmBDppIAt45oEv6",
-        "10": "BG_AD6v5dzHc9oTN-plC7Lgjk_wIy9QpZ2OmqrrSQupIP66xMJP7PIXIXDjMUTTIIVyoPZI2LQghsNTVftf-p8ZOYBYicfsmFAQBZTPOx0srk9eTz_3TvCfOxog4SAIOqRjCrvYX2vL9e0"
+        "10": "BG_AD6v5dzHc9oTN-plC7Lgjk_wIy9QpZ2OmqrrSQupIP66xMJP7PIXIXDjMUTTIIVyoPZI2LQghsNTVftf-p8ZOYBYicfsmFAQBZTPOx0srk9eTz_3TvCfOxog4SAIOqRjCrvYX2vL9e0",
+        "11": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_yvjdn0657u42"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_lv9qd4nifo5a"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -14656,7 +14676,7 @@
     },
     {
       "judul": "Wu Dong Qian Kun Season 7",
-      "updatedAt": "2026-12-12T09:11",
+      "updatedAt": "2026-12-20T08:54",
       "rating": "7.2",
       "kategori": "donghua populer",
       "genre": [
@@ -14679,7 +14699,8 @@
         "2": "DT_S9kQBW2fyD7gjgNKTfJTVb",
         "3": "DT_Vw5Z3aXc3ExGBY7Cv1cWn6",
         "4": "DT_3mHwN93NhZ48kjiPtTA1RV",
-        "5": "DT_6PhCb4JivDrT3VY4i3yU6s"
+        "5": "DT_6PhCb4JivDrT3VY4i3yU6s",
+        "6": "DT_KPtGNwjDKY5uoTrBae2U4Y"
       },
       "download": {
         "sl": [
