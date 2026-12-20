@@ -2602,7 +2602,7 @@
     },
     {
       "judul": "Lord of the Ancient gods Grave",
-      "updatedAt": "2026-12-15T22:50",
+      "updatedAt": "2026-12-20T08:53",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -2739,6 +2739,16 @@
           {
             "nama": "SUB ENG",
             "id": "DT_TanWc3KCcTtdyvcSqfj2xo"
+          }
+        ],
+        "510": [
+          {
+            "nama": "SUB INDO",
+            "id": "DT_662t8L6jFFb5mXnsEzYqhY"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "DT_MwmjiPb4szm68JhryTTCmM"
           }
         ]
       },
