@@ -4766,7 +4766,7 @@
     },
     {
       "judul": "swallowed star",
-      "updatedAt": "2026-12-14T18:39",
+      "updatedAt": "2026-12-22T06:18",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -4838,7 +4838,8 @@
         ],
         "252": "DT_JRTCpXrXxTmGkqvYPa1x8b",
         "253": "DT_QYGRcfAqdjSzm4pbyz6Q8P",
-        "254": "DM_k3XINtz2Y4apB9NHKsO"
+        "254": "DM_k3XINtz2Y4apB9NHKsO",
+        "255": "DM_k64ktZ3fYDLQR9NV7Ua"
       },
       "download": {
         "sl": [
@@ -8121,7 +8122,7 @@
     },
     {
       "judul": " Tensei Goblin dakedo Shitsumon Aru?",
-      "updatedAt": "2026-12-15T14:21",
+      "updatedAt": "2026-12-22T06:01",
       "kategori": "anime",
       "genre": [
         "fantasy",
@@ -8149,7 +8150,17 @@
         "8": "BG_AD6v5dwUzeYyxZxZ21s6BboQpLNofbPThGY3Mr8fLkE2YsCFBchvH1nXDUMkyfhvMbYsekqYZDPEOzY_6BfeeomnqCmhVlPWo7T8VgZusRgc1g1zwnB2Y8PyoHEOreqMIpo819iHLwtU",
         "9": "BG_AD6v5dxssDamTFjtZ09xnkqhlhyzbv-RUWg2iZ9ZEmn-GLqRUHB-Z48yBWcyzyQ7RNoYcwp9kZkMbN9EjUDWrYh1RXxj_qLg6j36eUEFWAGOBgFidKvKkf-Cgcc2WdDKH2ifTY_Gw4g",
         "10": "BG_AD6v5dyWOG9CU4CntPAQdfR2okoVFgryly3NImFhcsHpAL1LnBAx3AmSAsPDOQ-y2caeNYEIn_Q59RsyedwpdsS548XnRrUJUJtCJb7I9C_A82rzc_kDUNsqVDkQS3q1zHcXkZXPfWI",
-        "11": "BG_AD6v5dyur21MVEzWsINc5ZZ3PAhLuNwfTg_EPwb-vpVx9jZ7yhjR79ySWMb93HNAlvJKCmRJNWZU3ibYHdsFVfy4u9pkhvxTcAQU_ZVSMJgKhzb3SsSO132ASz1QBV79PJtxPfDCI78"
+        "11": "BG_AD6v5dyur21MVEzWsINc5ZZ3PAhLuNwfTg_EPwb-vpVx9jZ7yhjR79ySWMb93HNAlvJKCmRJNWZU3ibYHdsFVfy4u9pkhvxTcAQU_ZVSMJgKhzb3SsSO132ASz1QBV79PJtxPfDCI78",
+        "12": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_ert7zn272ue4"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_s31lzciag7f7"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -14437,7 +14448,7 @@
       "judul": " Mahou Shoujo Ikusei Keikaku: Restart",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-15T13:19",
+      "updatedAt": "2026-12-22T06:02",
       "kategori": "anime",
       "genre": [
         "action",
@@ -14504,7 +14515,17 @@
           }
         ],
         "10": "BG_AD6v5dwGd7f7oDyzR3GqaAgJu4_VyVvwbDqPgSTnfWbPNJanOh6Vkguck7s5bxB45O-8XmoPZ51OUPfjlbh-fOtFaMTilcdCdLYR7Y0Sjex6_gmT3wWP-ESZmqdH8_WrWW1IhKVcGX7_",
-        "11": "BG_AD6v5dzoVmbSv6Do3UdmJHITESZI_oFhaOBLnijhYFho_Q1KyVTlXqDjAUFyhI0iw1JoVptgFf7RYfMWVafSVd2ghakrBDiJstpdmLi37HvpKMhP3fDGVjfBWjvyFMN4UMHr92Y-5Soe"
+        "11": "BG_AD6v5dzoVmbSv6Do3UdmJHITESZI_oFhaOBLnijhYFho_Q1KyVTlXqDjAUFyhI0iw1JoVptgFf7RYfMWVafSVd2ghakrBDiJstpdmLi37HvpKMhP3fDGVjfBWjvyFMN4UMHr92Y-5Soe",
+        "12": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_fgiir6709n67"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_e6dyspxojzpo"
+          }
+        ]
       },
       "download": {
         "sl": [
