@@ -5168,7 +5168,7 @@
     },
     {
       "judul": "martial master",
-      "updatedAt": "2026-12-21T06:48",
+      "updatedAt": "2026-12-22T17:16",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5332,7 +5332,8 @@
             "nama": "SUB ENG",
             "id": "DT_9nP4X2jq6kiJ34QAL3bUEn"
           }
-        ]
+        ],
+        "720": "DT_NH2fgPVKubkHNS7BZawXyL"
       },
       "download": {
         "sl": [
@@ -5845,7 +5846,7 @@
     },
     {
       "judul": "100.000 Years of Refening qi",
-      "updatedAt": "2026-12-19T12:17",
+      "updatedAt": "2026-12-22T17:16",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -6003,7 +6004,8 @@
             "nama": "SUB ENG",
             "id": "DT_7afY6vYbezrWvLgpZPzafg"
           }
-        ]
+        ],
+        "405": "DT_ViNnVcViebC8FaHffngTSM"
       },
       "download": {
         "sl": [
@@ -14644,7 +14646,7 @@
     },
     {
       "judul": "Surviving The Apocalypse",
-      "updatedAt": "2026-12-14T13:28",
+      "updatedAt": "2026-12-22T17:16",
       "rating": "7.2",
       "kategori": "donghua populer",
       "genre": [
@@ -14670,7 +14672,9 @@
         "7": "DT_vohJBrkjywvXPKLk372HT",
         "8": "DT_2qEkesD7xLP1LN3imxZYTT",
         "9": "DT_JojE8pvqK3iMe9XGksompX",
-        "10": "DT_K7zmLgD1hrpHVWZBPqSR4U"
+        "10": "DT_K7zmLgD1hrpHVWZBPqSR4U",
+        "11": "DT_RCKkt6CtLzYV6obqNPX3aX",
+        "12": "DT_U3UKXbsagShCxcrNZcojkT"
       },
       "download": {
         "sl": [
