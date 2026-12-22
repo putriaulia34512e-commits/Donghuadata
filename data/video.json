@@ -528,7 +528,7 @@
     },
     {
       "judul": "Necromancer I Am the Scourge",
-      "updatedAt": "2026-12-11T10:01",
+      "updatedAt": "2026-12-22T18:19",
       "rating": "8.4",
       "kategori": "donghua populer",
       "genre": [
@@ -587,7 +587,27 @@
         "40": "DM_k7jMhwTAa4YKdrNmJfs",
         "41": "DM_k5PSQKoOfMnyGTNmJvg",
         "42": "DM_k3yMOUSmB3JfThNBm5I",
-        "43": "DM_k77DZc3LvubeQnNBmA2"
+        "43": "DM_k77DZc3LvubeQnNBmA2",
+        "44": [
+          {
+            "nama": "SERVER 1",
+            "id": "UB_my7yx43kcz8v"
+          },
+          {
+            "nama": "SERVER 1",
+            "id": "DM_k42TWwrKmGOBKCNX0AW"
+          }
+        ],
+        "45": [
+          {
+            "nama": "SERVER 2",
+            "id": "UB_7hzxyiix35xy"
+          },
+          {
+            "nama": "SERVER 2",
+            "id": "DM_k5I96ub4BIeVLnNX0AS"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -3207,7 +3227,7 @@
     },
     {
       "judul": "Shrouding the heavens",
-      "updatedAt": "2026-12-15T22:50",
+      "updatedAt": "2026-12-22T18:26",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -3287,7 +3307,8 @@
             "nama": "SUB ENG",
             "id": "DT_PgzSeX5QZkPaLsg18nhU5w"
           }
-        ]
+        ],
+        "195": "DT_FVp5Ckn1PAf2w7E5eL8AuB"
       },
       "download": {
         "sl": [
@@ -4875,7 +4896,7 @@
     },
     {
       "judul": "againt the sky supreme",
-      "updatedAt": "2026-12-18T15:00",
+      "updatedAt": "2026-12-22T18:25",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -4991,7 +5012,8 @@
         "573": "DT_TKpakEt14vmPXNknmz4CUd",
         "574": "DT_6c8vc48Wgb4m96fvVj9rbw",
         "575": "DM_koW2fMwWwcoyb2NJ6ge",
-        "576": "DT_7zXhPP89StK8y9SyuS1Mz2"
+        "576": "DT_7zXhPP89StK8y9SyuS1Mz2",
+        "577": "DT_QDt8dziQSoQsy3R4XWeSYs"
       },
       "download": {
         "sl": [
