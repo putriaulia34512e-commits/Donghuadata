@@ -188,7 +188,7 @@
     },
     {
       "judul": " The First Order Season 2",
-      "updatedAt": "2026-12-17T15:01",
+      "updatedAt": "2026-12-24T11:44",
       "kategori": "donghua populer",
       "genre": [
         "action",
@@ -231,7 +231,8 @@
             "nama": "SUB INDO SERVER 3",
             "id": "UB_9enzrclpn3e6"
           }
-        ]
+        ],
+        "3": "DM_k1K9yXYqhHRA4AO07Bw"
       },
       "download": {
         "sl": [
@@ -1248,7 +1249,7 @@
       "judul": " The Guardian of Daxia",
       "unlockEpisode": 1,
       "coinPrice": 120,
-      "updatedAt": "2026-12-24T10:24",
+      "updatedAt": "2026-12-24T11:44",
       "kategori": "donghua populer",
       "genre": [
         "action",
@@ -1318,7 +1319,8 @@
             "id": "DT_VUHV8YJfySWNC6vMkxTGVS"
           }
         ],
-        "27": "DT_4YdWYWempoMVTmHgor6eeJ"
+        "27": "DT_4YdWYWempoMVTmHgor6eeJ",
+        "28": "DT_XdFZYkJ7aYxRSCJ2H1gnvb"
       },
       "download": {
         "sl": [
@@ -1623,7 +1625,7 @@
     },
     {
       "judul": "Oriental Martial Academy",
-      "updatedAt": "2026-12-17T13:05",
+      "updatedAt": "2026-12-24T11:44",
       "kategori": "donghua populer",
       "genre": [
         "Action",
@@ -1689,7 +1691,8 @@
             "nama": "SUB ENG",
             "id": "DT_YCd93rS6mnvm7hAzVi3vXY"
           }
-        ]
+        ],
+        "24": "DT_U92UzyCjEXmcyLQPcf26bd"
       },
       "download": {
         "sl": [
@@ -13022,7 +13025,7 @@
       "judul": " Tantei wa Mou, Shindeiru. Season 2",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-17T07:11",
+      "updatedAt": "2026-12-24T11:44",
       "kategori": "anime",
       "genre": [
         "comedy",
@@ -13059,7 +13062,17 @@
         "8": "BG_AD6v5dw7-Fb10_1SDo16P-Z1rU39lK1TR_MJ4GtpsKaRqReWbvAMnX-mF1U3Aue3KcuP4_Pd66N-x8bwREHh7ks-9LLbsMTptmetk06WZy6OC7dGNnDv_dmm9k7zJwgxECp_gW9GnDhi",
         "9": "BG_AD6v5dyE16mSbezByYO-yReK7xUtdmuApp8mXpbNof-fCxjEJJhGQcb88if-ZTucMVq1v-baHF9uNCzBplUbu_9MRA3h_AVC4uxfQBw1m24-SjsrJ3B4p2jy8E4oOda0rpL-cGFddQM",
         "10": "BG_AD6v5dzpitfh_5tvk47AEwrnUwghKLclf5Fs5haEQH-ghoRSxd4u32JMmQ88_EQIxjS0vjYC0SE-iprDe6yGjUS98SeWkXMw_T8eRY38IMka6iUvC9C1j6ziE1L3aNaOP7hHOTLq_LEP",
-        "11": "BG_AD6v5dzEI8aPBPhQGjevc-S1phPrpleXo-WZB5X7pLasaIU_zhLM03NMSklz05tGiuDLTmKPPdJ3t_mj_j_U5lWZ6wTRMCji32NBDrFNp7hcUDhLRV6zxgkBbLGz1tzUlGgJ1RQFduA"
+        "11": "BG_AD6v5dzEI8aPBPhQGjevc-S1phPrpleXo-WZB5X7pLasaIU_zhLM03NMSklz05tGiuDLTmKPPdJ3t_mj_j_U5lWZ6wTRMCji32NBDrFNp7hcUDhLRV6zxgkBbLGz1tzUlGgJ1RQFduA",
+        "12": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_7l4lx6niew93"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_1k5pn2nlka0f"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -13078,7 +13091,7 @@
       "judul": " Sasaki to Pii-chan Season 2",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-17T07:10",
+      "updatedAt": "2026-12-24T11:44",
       "kategori": "anime",
       "genre": [
         "comedy",
@@ -13114,7 +13127,17 @@
         "8": "BG_AD6v5dzhubAAHQ2LNq8UVKBsFbfr1quxWbyEXLqKikZH9_9oVWGG77eyFMcD-smnYfF8FAiEUCBaGfqakgGYtQl3BJNwctdVchig1Alk_IUyVOyUF4I4jYEbnnal3nyR50mti98fj8I",
         "9": "BG_AD6v5dzifq_xQ7UjMBugbaM93xFgvFgt-qlAzF8lk5l-Jqpucq8DdOckA468xc8L4bZCdM5kRgRID8ON8_7yxdmp6fWdJm_0bQY0OPRdfzGBIR6IcAazS1nOYDlgmLxwEb3QkY7q9mKA",
         "10": "BG_AD6v5dwXXN2rWsY4dYBN3sVOmYc5z0EVqw5A_vIWAukEI1wQ4whPw3U8Rr5h6vLFm0ZZrWx4ZAtY--I5PVzush0TKEmTMbm6F7Z4lYMgzTIO_9Wr_AKzQx2ptkFOMK59_iCNYkKQa0w",
-        "11": "BG_AD6v5dwZcC7sY4GxCWOVw1tJd1UzosRwNzNhs9hT0olgFHlxX0uxN61ppf4mc4f7B-js390d3h_ZDz5y1zn7d0iDN56Fepqh_1mPma7r1rZa52XwGpth3F1x7w17zafN5Tz0Upo862tf"
+        "11": "BG_AD6v5dwZcC7sY4GxCWOVw1tJd1UzosRwNzNhs9hT0olgFHlxX0uxN61ppf4mc4f7B-js390d3h_ZDz5y1zn7d0iDN56Fepqh_1mPma7r1rZa52XwGpth3F1x7w17zafN5Tz0Upo862tf",
+        "12": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_xo7swoj0d7lr"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_9mn2apssmek9"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -14255,7 +14278,7 @@
     },
     {
       "judul": " Sekai Saikyou no Majo, Hajimemashita",
-      "updatedAt": "2026-12-17T07:11",
+      "updatedAt": "2026-12-24T11:44",
       "kategori": "anime",
       "genre": [
         "adventure",
@@ -14282,7 +14305,17 @@
         "8": "BG_AD6v5dxeizvcry4PwbEH-9pPlYbyj_PkGAf9qVILbAd3OT9zA0z_S6KmxVHkU41Y6gMleCWMNLr092cdMNdp8r3XbonQfLXViy0Wr8kkSeDtRgu08jttWRAiAhdshnqMkQNUTHRwo5E",
         "9": "BG_AD6v5dxJadtr114T8q37hLQnSQAZctR2o1MafSj0FwqUAy0nKY6dsgRZdj3tTATS-PIh9fTKsZ8xsbacCg80h9DVlZwN196CpWvIlxUc5nZTHfl8LDfZR1LMElADfmjaho_P3KkI3Jg",
         "10": "BG_AD6v5dy-fYzK5KFk44sklV0sMD0Hzd3IRp4k1vSt2D-0_dCZB4CEv2nISkyU7VugUNekZaeaE9pjC4czNyw3qTslO7SQWK8Uu0mAN1B-tlCA1tYGF18oCq4Y5oGV_SpsJNKiIDb6L9g",
-        "11": "BG_AD6v5dxmByXyPoyYMwttvkdSmHL66xVQUaiVhDPRNnCDzULJLh_F-8dBsJc_eKmMnQXHXWgryReQJ93d-MqXptFgXClHDKZMaGXnrUZF-R0bZOSEzVj8FXcQBKJRZk9N9BmBe_M6"
+        "11": "BG_AD6v5dxmByXyPoyYMwttvkdSmHL66xVQUaiVhDPRNnCDzULJLh_F-8dBsJc_eKmMnQXHXWgryReQJ93d-MqXptFgXClHDKZMaGXnrUZF-R0bZOSEzVj8FXcQBKJRZk9N9BmBe_M6",
+        "12": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_1beewjo5u1db"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_bxsbv7pfvmtm"
+          }
+        ]
       },
       "download": {
         "sl": [
@@ -14385,7 +14418,7 @@
     },
     {
       "judul": " Juuou Mujin Dandivine",
-      "updatedAt": "2026-12-18T07:34",
+      "updatedAt": "2026-12-24T11:44",
       "kategori": "anime",
       "genre": [
         "Action",
@@ -14412,7 +14445,8 @@
         "8": "BG_AD6v5dxwS5I5TxkTPnxzwHhrdQ9Cn1tcH1wIpcHsLM_Qr2DI_z15BhpbeWTZvnh3dK4sKgzQDXnofpXxTfZ3BB8lo9ny9DGL-8WBDIJyoEJsERdqx0v_G2LBnqA4dr25c9hn1SS3HryA",
         "9": "BG_AD6v5dzfn9rhGAxToNSFMyu9Qrzbea3W581uem14H06lBJJkruPMzFAbxcnmVgi3TEymdYrvbbo3aatYgBuOGTmlC7noWLhLgBC0QPll7pPRRnGoY2BDEYekZeB3362aM-ZMgVFfhHLv",
         "10": "BG_AD6v5dwBLZJw4tnmNgSWHaRKIQtpQwFGfnkyXehp_De9FYBhtOKRlz8GSbZAF0T6jjIDjc6IQvAlNNrvycxKMOdVOI7k2qjTPAGdRTwr-eRXI6Kkby0IkplcPJG1qa6lOkNKzX5MeVE",
-        "11": "BG_AD6v5dwMcLRz7KoKFlwtkZeytqlkSroM64zFF6KedT--6mqX-pHjpHJOgH11R2KKv0UMg7a2-yk-o9MZSMmMdAyW4rrK0YdfwPmqKdSqYVu9JL7A70VM5nO_m2JSqiJ9JTk7IYFk_o8"
+        "11": "BG_AD6v5dwMcLRz7KoKFlwtkZeytqlkSroM64zFF6KedT--6mqX-pHjpHJOgH11R2KKv0UMg7a2-yk-o9MZSMmMdAyW4rrK0YdfwPmqKdSqYVu9JL7A70VM5nO_m2JSqiJ9JTk7IYFk_o8",
+        "12": "BG_AD6v5dxi9P3dsGfHKP7Q0Z4OF7u4JKB1BsHcNMamhrI3llDbfzCYdm1yfSrQ9C1hX7FoEC7jJ_zWpwTdW1fvaZMrSEkjuZom8ouwGw8OGZivuEuGHvsfmxJ2_z16_lIJscT6k1cwEkWo"
       },
       "download": {
         "sl": [
