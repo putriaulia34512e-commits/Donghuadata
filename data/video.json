@@ -4904,7 +4904,7 @@
     },
     {
       "judul": "againt the sky supreme",
-      "updatedAt": "2026-12-22T18:25",
+      "updatedAt": "2026-12-25T16:44",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5021,7 +5021,8 @@
         "574": "DT_6c8vc48Wgb4m96fvVj9rbw",
         "575": "DM_koW2fMwWwcoyb2NJ6ge",
         "576": "DT_7zXhPP89StK8y9SyuS1Mz2",
-        "577": "DT_QDt8dziQSoQsy3R4XWeSYs"
+        "577": "DT_QDt8dziQSoQsy3R4XWeSYs",
+        "578": "DT_5HwxXKEJ84ddXyW64RRyCe"
       },
       "download": {
         "sl": [
@@ -5578,7 +5579,7 @@
     },
     {
       "judul": "The great rules 3D",
-      "updatedAt": "2026-12-18T15:00",
+      "updatedAt": "2026-12-25T16:47",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5633,7 +5634,8 @@
         "49": "DT_HMoJy8Qousv6mmkpEnwjs3",
         "50": "DT_6wC14LLi423dwjL9tgDL6d",
         "51": "DM_k7bkoN4cpNGC2FNBfJc",
-        "52": "DT_77S5iatBCazs1bmoGRDHWo"
+        "52": "DT_77S5iatBCazs1bmoGRDHWo",
+        "53": "DT_MZV7WoPb9KUZv2bcZASY97"
       },
       "download": {
         "sl": [
@@ -5692,7 +5694,7 @@
     },
     {
       "judul": "supreme GODS EMPEROR",
-      "updatedAt": "2026-12-21T16:00",
+      "updatedAt": "2026-12-25T16:44",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5825,7 +5827,8 @@
           }
         ],
         "667": "DT_6MXtDKHZ13XPtbXVM4RrAA",
-        "668": "DT_V8YZ6eY4sD5B3TAL7L6xJq"
+        "668": "DT_V8YZ6eY4sD5B3TAL7L6xJq",
+        "669": "DT_LBJ9egFxfCArNtjzkWkkY"
       },
       "download": {
         "sl": [
@@ -6289,7 +6292,7 @@
     },
     {
       "judul": "Lingwu continent",
-      "updatedAt": "2026-12-21T16:02",
+      "updatedAt": "2026-12-25T16:47",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -6375,7 +6378,8 @@
         "240": "DM_k3YMkqRd4sni9VNBjSe",
         "241": "DM_k6hLKZfSkR9d5ZNGYYG",
         "242": "DM_k3ht09cKOggOLQNOM6K",
-        "243": "DM_k6iarbti2SRzIYNUuBI"
+        "243": "DM_k6iarbti2SRzIYNUuBI",
+        "244": "DT_5xQvXSkqYC5ifeS6wzHYJs"
       },
       "download": {
         "sl": [
@@ -7044,7 +7048,7 @@
     },
     {
       "judul": "Azure legacy (The Demon Hunter)",
-      "updatedAt": "2026-12-18T15:00",
+      "updatedAt": "2026-12-25T16:44",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -7123,7 +7127,8 @@
         "105": "DT_Kh6zEXyZxF9EoTjSifaPRR",
         "106": "DT_M1N38Tw5dbLnxAA32w34ut",
         "107": "RV_nmhcwzza40en",
-        "108": "DT_XTXxoxx7PauUDyapAG4Zbd"
+        "108": "DT_XTXxoxx7PauUDyapAG4Zbd",
+        "109": "DT_RXWEbqFm1CyEqSpTvJArow"
       },
       "download": {
         "sl": [
@@ -12822,7 +12827,7 @@
       "judul": " Hyouken no Majutsushi ga Sekai wo Suberu II",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-18T07:34",
+      "updatedAt": "2026-12-25T17:43",
       "kategori": "anime",
       "genre": [
         "action",
@@ -12865,6 +12870,16 @@
           {
             "nama": "SERVER 2 INDO SUB",
             "id": "BG_AD6v5dxBh0IANeaA8eVv1ERXYhZBWD4xy5zGkRxC7Sxw8YZqXJNf9QP4xq5aikqXi9U__IACmRmS7LaaE4xBNoVMlxj01BSe9hhdZrHDzhfTXyAEY8L0FFb4eCWCljU-RKoKp5Y7zEA"
+          }
+        ],
+        "12": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_btdwwl9o6ed2"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_jibgf30yja12"
           }
         ]
       },
