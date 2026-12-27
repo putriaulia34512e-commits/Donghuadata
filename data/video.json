@@ -15090,6 +15090,35 @@
           "#"
         ]
       }
+    },
+    {
+      "judul": "Absolute Resonance",
+      "updatedAt": "2026-12-27T14:34",
+      "rating": "7.2",
+      "kategori": "donghua populer",
+      "genre": [
+        "Action",
+        "Fantasy",
+        "adventure"
+      ],
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjispfhFLQYu5frPk5gY0rytfVrSKrh_Asoif9la8JVEL5Tcqaiv3itdFIbT3H5ldUvbxDU_-VrQbTQRJfIUDqoGhozHpZu1i5Hm0xP0fc6zTeDJBkBnLYoEn4QeLOFruCDRZ8VXs9SjoSPt1TS2GlUX6pk80NVJ-AU31zpd8y7D7_n9VuyHJSjV3FOkJG9/s1365/Absolute-Resonance.jpg",
+      "jadwal": "Senin",
+      "status": "ongoing",
+      "studio": "CG YEAR",
+      "season": "winter 2027",
+      "durasi": "20 Min/Eps",
+      "totalEp": "36",
+      "mulaiDari": 1,
+      "eps": {
+        "1": "DT_37w1ofLvnLaEhYm3dwp86j",
+        "2": "DT_PDfM8M1Sj5TYcJAxKkEDV",
+        "3": "DT_QsRLudvZoskCMAtvw2dbLn"
+      },
+      "download": {
+        "sl": [
+          "#"
+        ]
+      }
     }
   ],
   "images": [
