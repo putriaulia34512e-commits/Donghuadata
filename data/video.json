@@ -12805,7 +12805,7 @@
       "judul": " Tokyo Revengers: Santen Sensou-hen",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-19T12:17",
+      "updatedAt": "2026-12-26T07:10",
       "kategori": "anime",
       "genre": [
         "action",
@@ -12850,6 +12850,24 @@
           {
             "nama": "SUB ENG",
             "id": "UB_s45czlwpk48m"
+          }
+        ],
+        "13": [
+          {
+            "nama": "INDO SUB SERVER 1",
+            "id": "MM_72ombgzibua"
+          },
+          {
+            "nama": "ENG SUB SERVER 2",
+            "id": "UB_pqfs7nyzrs2"
+          },
+          {
+            "nama": "INDO SUB SERVER 3",
+            "id": "UB_bgb7tltzozzk"
+          },
+          {
+            "nama": "ENG SUB SERVER 4",
+            "id": "UB_lzworm7qkys"
           }
         ]
       },
@@ -12944,7 +12962,7 @@
       "judul": " Zombie Sagashitemasu",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-20T08:31",
+      "updatedAt": "2026-12-27T07:10",
       "kategori": "anime",
       "genre": [
         "adventure",
@@ -12984,6 +13002,16 @@
           {
             "nama": "SUB ENG",
             "id": "UB_lv9qd4nifo5a"
+          }
+        ],
+        "12": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_nzsbwiymwsba"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_qcwihehzshzb"
           }
         ]
       },
