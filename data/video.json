@@ -957,7 +957,7 @@
     },
     {
       "judul": "one Slash the sky ",
-      "updatedAt": "2026-12-21T16:00",
+      "updatedAt": "2026-12-28T13:40",
       "rating": "7.8",
       "kategori": "donghua populer",
       "genre": [
@@ -1001,7 +1001,8 @@
         "20": "DT_BwADjweYnrn3N1EyDFXBgs",
         "21": "DT_5ejPrhozkFNpfmmkodVrQe",
         "22": "DT_HDsDVyJYF99JriWFDUsYhe",
-        "23": "DT_YP64e4oCsFcfnjwyAxrC4r"
+        "23": "DT_YP64e4oCsFcfnjwyAxrC4r",
+        "24": "DT_k6TG6bcsurPEFWO7HRk"
       },
       "download": {
         "sl": [
@@ -2306,7 +2307,7 @@
     },
     {
       "judul": "Renegade imortall",
-      "updatedAt": "2026-12-21T06:48",
+      "updatedAt": "2026-12-28T13:40",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -2396,7 +2397,8 @@
           }
         ],
         "171": "DT_Jj1Bcwt14MaqRwYAXrSNie",
-        "172": "DT_37MCneCMWP59AefhBZqgNo"
+        "172": "DT_37MCneCMWP59AefhBZqgNo",
+        "173": "DT_46YQCR8dRiioBaMqAZRPSY"
       },
       "download": {
         "sl": [
@@ -4949,7 +4951,7 @@
     },
     {
       "judul": "againt the sky supreme",
-      "updatedAt": "2026-12-25T16:44",
+      "updatedAt": "2026-12-28T13:40",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5067,7 +5069,8 @@
         "575": "DM_koW2fMwWwcoyb2NJ6ge",
         "576": "DT_7zXhPP89StK8y9SyuS1Mz2",
         "577": "DT_QDt8dziQSoQsy3R4XWeSYs",
-        "578": "DT_5HwxXKEJ84ddXyW64RRyCe"
+        "578": "DT_5HwxXKEJ84ddXyW64RRyCe",
+        "579": "DT_GFzbSUvmZLtaJnbAkup8wo"
       },
       "download": {
         "sl": [
@@ -5742,7 +5745,7 @@
     },
     {
       "judul": "supreme GODS EMPEROR",
-      "updatedAt": "2026-12-25T16:44",
+      "updatedAt": "2026-12-28T13:40",
       "kategori": "donghua populer",
       "genre": [
         "Fantasy",
@@ -5876,7 +5879,8 @@
         ],
         "667": "DT_6MXtDKHZ13XPtbXVM4RrAA",
         "668": "DT_V8YZ6eY4sD5B3TAL7L6xJq",
-        "669": "DT_LBJ9egFxfCArNtjzkWkkY"
+        "669": "DT_LBJ9egFxfCArNtjzkWkkY",
+        "670": "DT_XEGhUoppMrv6Gq9cx2cnUP"
       },
       "download": {
         "sl": [
@@ -14426,7 +14430,7 @@
       "judul": " Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-21T16:00",
+      "updatedAt": "2026-12-28T13:40",
       "kategori": "anime",
       "genre": [
         "action",
@@ -14484,6 +14488,16 @@
           {
             "nama": "SUB ENG",
             "id": "UB_kt4u2p1bi3dy"
+          }
+        ],
+        "13": [
+          {
+            "nama": "SUB INDO",
+            "id": "UB_z00ochavf4b1"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "UB_81c437154urt"
           }
         ]
       },
