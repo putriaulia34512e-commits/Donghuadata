@@ -13142,7 +13142,7 @@
       "judul": " Tantei wa Mou, Shindeiru. Season 2",
       "unlockEpisode": 2,
       "coinPrice": 120,
-      "updatedAt": "2026-12-24T11:44",
+      "updatedAt": "2026-12-31T21:44",
       "kategori": "anime",
       "genre": [
         "comedy",
@@ -13188,6 +13188,16 @@
           {
             "nama": "SUB ENG",
             "id": "UB_1k5pn2nlka0f"
+          }
+        ],
+        "13": [
+          {
+            "nama": "SUB INDO",
+            "id": "FD_xQzbeEXoSq"
+          },
+          {
+            "nama": "SUB ENG",
+            "id": "FD_Fvmtu1X4Dm"
           }
         ]
       },
