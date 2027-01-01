@@ -107,7 +107,7 @@
         ]
       }
     },
-     {
+    {
       "judul": "Allure The Warring Goddess",
       "updatedAt": "2027-01-01T20:16",
       "kategori": "donghua populer",
@@ -126,20 +126,20 @@
       "sinopsis": "Qin Aofeng, seorang tentara bayaran modern, bereinkarnasi ke dalam dunia fantasi yang dipenuhi makhluk-makhluk sihir. Dengan menyamar sebagai laki-laki, ia melepaskan citra sebagai “tuan muda ketujuh yang tak berguna” untuk berubah menjadi seorang jenius yang tiada tanding. Perjalanannya membentang melintasi Benua Brilliance, Tanah Pengasingan Utara, dan Benua Para Dewa saat ia memulai petualangan untuk mencari keluarganya dan menantang jajaran para dewa.",
       "mulaiDari": 1,
       "eps": {
-      "1": "DT_EE8bgZcGo71Q7yyEsL8kL1",
-      "2": "DT_F9T4TUwTaDohZNmsYyL1F4",
-      "3": "DT_NwcTeYemNpQVzbSmCt98TZ",
-      "4": "DT_EGY31LYqDVUtmHoKMmHVeh",
-      "5": "DT_V2TP4kZRSBJAmNMTZCYLvz",
-      "6": "DT_SjEmfSUESRZSmh67Ht6StE",
-      "7": "DT_B5fnz4d6ejoN4PbwC33VfL",
-      "8": "DT_CnwnZRXiTGzbPNXasgPuqL",
-      "9": "DT_g4xNqdYvE9Qay3ACGwRo4",
-      "10": "DT_HESHYZRAZS2ZJeDnnRgz2F",
-      "11": "DT_ErTfTwEJjMCKGJiXVgFtib",
-      "12": "DT_PVGzct554JJNPXYh96jTpm",
-      "13": "DT_8SxftengovJZ29zUxSYHJe",
-      "14": "DT_4xESYWHbrAShNt4hL6ZebN"
+        "1": "DT_EE8bgZcGo71Q7yyEsL8kL1",
+        "2": "DT_F9T4TUwTaDohZNmsYyL1F4",
+        "3": "DT_NwcTeYemNpQVzbSmCt98TZ",
+        "4": "DT_EGY31LYqDVUtmHoKMmHVeh",
+        "5": "DT_V2TP4kZRSBJAmNMTZCYLvz",
+        "6": "DT_SjEmfSUESRZSmh67Ht6StE",
+        "7": "DT_B5fnz4d6ejoN4PbwC33VfL",
+        "8": "DT_CnwnZRXiTGzbPNXasgPuqL",
+        "9": "DT_g4xNqdYvE9Qay3ACGwRo4",
+        "10": "DT_HESHYZRAZS2ZJeDnnRgz2F",
+        "11": "DT_ErTfTwEJjMCKGJiXVgFtib",
+        "12": "DT_PVGzct554JJNPXYh96jTpm",
+        "13": "DT_8SxftengovJZ29zUxSYHJe",
+        "14": "DT_4xESYWHbrAShNt4hL6ZebN"
       },
       "download": {
         "sl": [
@@ -166,8 +166,8 @@
       "totalEp": "52",
       "mulaiDari": 1,
       "eps": {
-      "1": "DT_MZV7WoPb9KUZv2bcZASY97",
-      "2": "DT_JecHDxvoj4e46snAS8CzHS"
+        "1": "DT_MZV7WoPb9KUZv2bcZASY97",
+        "2": "DT_JecHDxvoj4e46snAS8CzHS"
       },
       "download": {
         "sl": [
@@ -5724,7 +5724,7 @@
         "Adventure"
       ],
       "rating": "7.6",
-      "status": "end",
+      "status": "End",
       "jadwal": "Jumat",
       "poster": "https://i.ibb.co.com/MyCD5CvJ/images-2.jpg",
       "studio": "Motion Magic",
