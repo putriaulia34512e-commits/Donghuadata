@@ -107,7 +107,46 @@
         ]
       }
     },
-    
+     {
+      "judul": "Allure The Warring Goddess",
+      "updatedAt": "2027-01-01T20:16",
+      "kategori": "donghua populer",
+      "genre": [
+        "Ai",
+        "Action",
+        "fantasy"
+      ],
+      "rating": "7.6",
+      "status": "Ongoing",
+      "jadwal": "minggu",
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirHbqgrGBrZaqf8YiulywJiwKzix3hzQyCS27gH3msBjMELP_q_YDMUysQsnbQzhnttGEIfj2fHlP8wQXi74m_cvysf_tNwWUEVAIkigiteFOO8UiCicMM2rE8_bv0gtogzxGdQVq09X-T8z92TghYJxZ6NuswxyBLIOYLHNKumtA12zenbppewWcX3pw-/s655/images%20(15).jpeg",
+      "season": "2026",
+      "durasi": "15 Min/Eps",
+      "totalEp": "15",
+      "sinopsis": "Qin Aofeng, seorang tentara bayaran modern, bereinkarnasi ke dalam dunia fantasi yang dipenuhi makhluk-makhluk sihir. Dengan menyamar sebagai laki-laki, ia melepaskan citra sebagai “tuan muda ketujuh yang tak berguna” untuk berubah menjadi seorang jenius yang tiada tanding. Perjalanannya membentang melintasi Benua Brilliance, Tanah Pengasingan Utara, dan Benua Para Dewa saat ia memulai petualangan untuk mencari keluarganya dan menantang jajaran para dewa.",
+      "mulaiDari": 1,
+      "eps": {
+      "1": "DT_EE8bgZcGo71Q7yyEsL8kL1",
+      "2": "DT_F9T4TUwTaDohZNmsYyL1F4",
+      "3": "DT_NwcTeYemNpQVzbSmCt98TZ"
+      "4": "DT_EGY31LYqDVUtmHoKMmHVeh",
+      "5": "DT_V2TP4kZRSBJAmNMTZCYLvz",
+      "6": "DT_SjEmfSUESRZSmh67Ht6StE",
+      "7": "DT_B5fnz4d6ejoN4PbwC33VfL",
+      "8": "DT_CnwnZRXiTGzbPNXasgPuqL",
+      "9": "DT_g4xNqdYvE9Qay3ACGwRo4",
+      "10": "DT_HESHYZRAZS2ZJeDnnRgz2F",
+      "11": "DT_ErTfTwEJjMCKGJiXVgFtib",
+      "12": "DT_PVGzct554JJNPXYh96jTpm",
+      "13": "DT_8SxftengovJZ29zUxSYHJe",
+      "14": "DT_4xESYWHbrAShNt4hL6ZebN"
+      },
+      "download": {
+        "sl": [
+          "#"
+        ]
+      }
+    },
     {
       "judul": "The great rules 3D season 3",
       "updatedAt": "2027-01-01T15:16",
