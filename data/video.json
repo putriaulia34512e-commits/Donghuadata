@@ -107,6 +107,35 @@
         ]
       }
     },
+    
+    {
+      "judul": "The great rules 3D season 3",
+      "updatedAt": "2027-01-01T15:16",
+      "kategori": "donghua populer",
+      "genre": [
+        "Fantasy",
+        "Action",
+        "Adventure"
+      ],
+      "rating": "7.6",
+      "status": "Ongoing",
+      "jadwal": "Jumat",
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfLhEPpCK4yHRVM0kD6IJi5lqCHFLYf5L2QT7doRHHPLkOV0m2Mli9-QXNb379WOnVfwS1QUnslGGHWzun54r42qwYL0BrOQB4z7oc_KeDDPQyDt2QRzgMLd7TrUmw1Ob858Xw1Rfr1Ulu8TOzuDQUvc5BrLRNj8P0wbx-0swvzOV_JmqzaF6a45lhVGzF/s603/Screenshot_2027_0101_154746.png",
+      "studio": "Motion Magic",
+      "season": "2027",
+      "durasi": "23 Min/Eps",
+      "totalEp": "52",
+      "mulaiDari": 1,
+      "eps": {
+      "1": "DT_MZV7WoPb9KUZv2bcZASY97",
+      "2": "DT_JecHDxvoj4e46snAS8CzHS"
+      },
+      "download": {
+        "sl": [
+          "#"
+        ]
+      }
+    },
     {
       "judul": " Xue Zhong Han Dao Xing (Warriors Brisk in Snow?)",
       "updatedAt": "2026-12-30T22:26",
@@ -5656,7 +5685,7 @@
         "Adventure"
       ],
       "rating": "7.6",
-      "status": "Ongoing",
+      "status": "end",
       "jadwal": "Jumat",
       "poster": "https://i.ibb.co.com/MyCD5CvJ/images-2.jpg",
       "studio": "Motion Magic",
